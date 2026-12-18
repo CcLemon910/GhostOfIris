@@ -733,6 +733,7 @@ function drawHUD() {
   T(EYE_SIDE_NAME[activeEye] || '', 48, 290 + (stamina <= 0 ? 22 : 0), 14, C.cream, LEFT, true);
   const other = otherEye(activeEye);
   button('相簿', 440, 80, 110, 40, () => { albumBack = 'room'; scene = 'album'; }, { size: 16 });
+  button('← 首頁', 560, 80, 110, 40, () => { saveState(); shopOpen = false; if (camOn) toggleCam(); scene = 'start'; beep(600); }, { size: 16 });
   if (slots[other]) button(`切換到${EYE_SIDE_NAME[other]}的 ${slots[other].sp.name}`, 440, 28, 300, 44, () => { saveState(); openSlot(other); }, { size: 17 });
   else if (canHatchSecond()) button(`孵化${EYE_SIDE_NAME[other]}的瞳靈 ✦`, 440, 28, 260, 44, () => { saveState(); enterEyeSelect(); }, { size: 17, col: C.yellow, hoverCol: C.white });
   T(stamina <= 0 ? '睡著了… 眨眨眼叫醒牠' : '', 48, 290, 15, C.yellow, LEFT, true);
