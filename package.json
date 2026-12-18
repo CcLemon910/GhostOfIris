@@ -1,0 +1,17 @@
+{
+  "name": "tongling-online",
+  "version": "1.0.0",
+  "description": "瞳靈 Ghost of Iris：遊戲網頁＋帳號、好友、借用瞳靈、線上乾瞪眼與 PVP 伺服器",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "pg": "^8.13.1",
+    "socket.io": "^4.8.1"
+  }
+}
